@@ -1,0 +1,7 @@
+DROP mysql-connector-j-8.x.x.jar INTO THIS FOLDER.
+
+Download from: https://dev.mysql.com/downloads/connector/j/
+Choose: Platform Independent → ZIP Archive
+Extract and copy the .jar file here.
+
+NetBeans will automatically add it to the project classpath.

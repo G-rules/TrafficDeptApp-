@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app version="4.0" xmlns="http://xmlns.jcp.org/xml/ns/javaee" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee http://xmlns.jcp.org/xml/ns/javaee/web-app_4_0.xsd">
+    <display-name>Traffic Department Management</display-name>
+    <servlet>
+        <servlet-name>PaymentServlet</servlet-name>
+        <servlet-class>com.traffic.servlet.PaymentServlet</servlet-class>
+    </servlet>
+    <servlet>
+    <servlet-name>AIProxyServlet</servlet-name>
+    <servlet-class>com.traffic.servlet.AIProxyServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+    <servlet-name>AIProxyServlet</servlet-name>
+    <url-pattern>/ai/chat</url-pattern>
+</servlet-mapping>
+    <welcome-file-list>
+        <welcome-file>index.jsp</welcome-file>
+    </welcome-file-list>
+    <error-page>
+        <error-code>404</error-code>
+        <location>/views/error.jsp</location>
+    </error-page>
+    <error-page>
+        <error-code>500</error-code>
+        <location>/views/error.jsp</location>
+    </error-page>
+    
+</web-app>
